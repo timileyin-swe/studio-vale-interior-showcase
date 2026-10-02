@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Studio Vale — premium interior design concept website." />
+  <title>Studio Vale — Interior Design</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="chapters.css" />
+</head>
+<body>
+  <main>
+    <section class="hero-story" id="top" aria-label="Studio Vale introduction">
+      <div class="hero-sticky">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-hidden="true">
+          <source src="assets/hero.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <header class="site-header">
+          <a class="brand" href="#top" aria-label="Studio Vale home">STUDIO VALE</a>
+          <span class="chapter" aria-hidden="true">01 / INTRO</span>
+          <a class="menu-button" href="#projects">PROJECTS</a>
+        </header>
+
+        <div class="story-stage stage-1 is-active" data-stage="0">
+          <p class="eyebrow">INTERIOR ARCHITECTURE &amp; DESIGN</p>
+          <h1>SPACES,<br><em>THOUGHTFULLY</em><br>SHAPED.</h1>
+          <p class="support">Interiors designed around the way people actually live.</p>
+        </div>
+
+        <div class="story-stage stage-2" data-stage="1">
+          <p class="eyebrow">WHAT WE CREATE</p>
+          <h2>Residential.<br>Commercial.<br>Hospitality.</h2>
+          <p class="support">London &amp; beyond.</p>
+        </div>
+
+        <div class="story-stage stage-3" data-stage="2">
+          <p class="eyebrow">OUR POINT OF VIEW</p>
+          <blockquote>Design rooted in <em>people, material</em> and place.</blockquote>
+        </div>
+
+        <div class="story-stage stage-4" data-stage="3">
+          <p class="eyebrow">YOUR SPACE, NEXT</p>
+          <h2>Have a space<br>in mind?</h2>
+          <div class="hero-actions">
+            <a class="cta-primary" href="#enquire">START A PROJECT <span aria-hidden="true">↗</span></a>
+            <a class="cta-secondary" href="#projects">EXPLORE OUR WORK <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="scroll-indicator" aria-hidden="true">
+          <span>SCROLL</span><span class="line"></span><span class="count">01</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-intro" id="projects" aria-labelledby="projects-heading">
+      <span class="projects-intro__ghost" aria-hidden="true">02</span>
+      <div class="projects-intro__meta">
+        <span>02 / SELECTED PROJECTS</span>
+        <span>2026</span>
+      </div>
+      <h2 id="projects-heading"><span class="intro-line">A selection of spaces</span><br><em class="intro-line intro-line--italic">made to be lived in.</em></h2>
+      <div class="projects-intro__aside">
+        <p>Four distinct residences, each shaped by material, light and the character of its setting.</p>
+        <a class="projects-intro__cue" href="#project-chelsea" aria-label="Scroll to the first selected project">
+          <span>SCROLL INTO THE PROJECTS</span><b aria-hidden="true">↓</b>
+        </a>
+      </div>
+    </section>
+
+    <section class="project-list" aria-label="Selected interior projects">
+      <article class="project-card" id="project-chelsea" data-project="chelsea">
+        <div class="project-media-wrap">
+          <div class="project-image-motion"><img class="project-media" src="assets/projects/chelsea.jpg" alt="Warm contemporary Chelsea living room with walnut joinery" loading="eager" /></div>
+          <div class="project-tint" aria-hidden="true"></div>
+          <div class="project-index" aria-hidden="true">01</div>
+          <div class="project-copy">
+            <div class="project-meta"><span>RESIDENTIAL</span><span>CHELSEA, LONDON</span><span>2026</span></div>
+            <h3>Chelsea<br><em>Residence</em></h3>
+            <button class="project-open" type="button" aria-label="View Chelsea Residence">VIEW PROJECT <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-project="cotswolds">
+        <div class="project-media-wrap">
+          <div class="project-image-motion"><img class="project-media" src="assets/projects/cotswolds.jpg" alt="Cotswolds stone residence with oak beams and countryside views" loading="lazy" /></div>
+          <div class="project-tint" aria-hidden="true"></div>
+          <div class="project-index" aria-hidden="true">02</div>
+          <div class="project-copy">
+            <div class="project-meta"><span>RESIDENTIAL</span><span>COTSWOLDS</span><span>2026</span></div>
+            <h3>Cotswolds<br><em>Retreat</em></h3>
+            <button class="project-open" type="button" aria-label="View Cotswolds Retreat">VIEW PROJECT <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-project="mayfair">
+        <div class="project-media-wrap">
+          <div class="project-image-motion"><img class="project-media" src="assets/projects/mayfair.jpg" alt="Mayfair penthouse interior overlooking the London skyline at dusk" loading="lazy" /></div>
+          <div class="project-tint" aria-hidden="true"></div>
+          <div class="project-index" aria-hidden="true">03</div>
+          <div class="project-copy">
+            <div class="project-meta"><span>RESIDENTIAL</span><span>MAYFAIR, LONDON</span><span>2026</span></div>
+            <h3>Mayfair<br><em>Penthouse</em></h3>
+            <button class="project-open" type="button" aria-label="View Mayfair Penthouse">VIEW PROJECT <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-project="hampstead">
+        <div class="project-media-wrap">
+          <div class="project-image-motion"><img class="project-media" src="assets/projects/hampstead.jpg" alt="Hampstead garden residence opening into lush greenery" loading="lazy" /></div>
+          <div class="project-tint" aria-hidden="true"></div>
+          <div class="project-index" aria-hidden="true">04</div>
+          <div class="project-copy">
+            <div class="project-meta"><span>RESIDENTIAL</span><span>HAMPSTEAD, LONDON</span><span>2026</span></div>
+            <h3>Hampstead<br><em>Garden House</em></h3>
+            <button class="project-open" type="button" aria-label="View Hampstead Garden House">VIEW PROJECT <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="materials-explorer" id="materials" aria-labelledby="materials-heading">
+      <div class="materials-intro">
+        <div class="materials-intro__meta">
+          <span>03 / MATERIAL EXPLORER</span>
+          <span>TACTILITY · LIGHT · DETAIL</span>
+        </div>
+        <h2 id="materials-heading">Material has a <em>voice.</em></h2>
+        <p>Scroll through five material studies. Each one shifts the atmosphere while keeping the experience quiet, tactile and architectural.</p>
+      </div>
+
+      <div class="materials-scroll">
+        <div class="materials-sticky">
+          <div class="materials-images">
+            <img class="material-image is-active" data-material-image="stone" src="assets/materials/stone.jpg" alt="" />
+            <img class="material-image" data-material-image="wood" src="assets/materials/wood.jpg" alt="" loading="lazy" />
+            <img class="material-image" data-material-image="textile" src="assets/materials/textile.jpg" alt="" loading="lazy" />
+            <img class="material-image" data-material-image="metal" src="assets/materials/metal.jpg" alt="" loading="lazy" />
+            <img class="material-image" data-material-image="glass" src="assets/materials/glass.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="materials-shade"></div>
+          <nav class="materials-nav" aria-label="Material explorer">
+            <button type="button" class="material-nav-button is-active" data-material-target="stone">STONE</button>
+            <button type="button" class="material-nav-button" data-material-target="wood">WOOD</button>
+            <button type="button" class="material-nav-button" data-material-target="textile">TEXTILE</button>
+            <button type="button" class="material-nav-button" data-material-target="metal">METAL</button>
+            <button type="button" class="material-nav-button" data-material-target="glass">GLASS</button>
+          </nav>
+          <div class="materials-counter"><span class="materials-counter__current">01</span><span>/ 05</span></div>
+          <div class="materials-caption">
+            <span class="materials-caption__kicker">NATURAL STONE</span>
+            <p class="materials-caption__text">Honed limestone and travertine bring weight, softness and quiet permanence.</p>
+          </div>
+        </div>
+
+        <div class="material-steps">
+          <article class="material-step is-active" id="material-stone" data-material="stone" data-number="01" data-kicker="NATURAL STONE" data-caption="Honed limestone and travertine bring weight, softness and quiet permanence.">
+            <div class="material-step__copy"><span>01</span><h3>Stone</h3><p>Weight without heaviness. Texture that catches light slowly.</p></div>
+          </article>
+          <article class="material-step" id="material-wood" data-material="wood" data-number="02" data-kicker="NATURAL WOOD" data-caption="Oak and walnut introduce warmth, grain and the precision of crafted joinery.">
+            <div class="material-step__copy"><span>02</span><h3>Wood</h3><p>Warmth, rhythm and grain shaped into architectural detail.</p></div>
+          </article>
+          <article class="material-step" id="material-textile" data-material="textile" data-number="03" data-kicker="TEXTILE" data-caption="Linen, wool and boucle soften edges and make a space feel genuinely lived in.">
+            <div class="material-step__copy"><span>03</span><h3>Textile</h3><p>Softness you can almost feel before you touch it.</p></div>
+          </article>
+          <article class="material-step" id="material-metal" data-material="metal" data-number="04" data-kicker="METAL" data-caption="Brushed brass and aged bronze add definition, patina and a restrained sense of precision.">
+            <div class="material-step__copy"><span>04</span><h3>Metal</h3><p>Precise lines, quiet patina and controlled reflection.</p></div>
+          </article>
+          <article class="material-step" id="material-glass" data-material="glass" data-number="05" data-kicker="ARCHITECTURAL GLASS" data-caption="Clear, fluted and smoked glass layer light while keeping spaces visually connected.">
+            <div class="material-step__copy"><span>05</span><h3>Glass</h3><p>Transparency, diffusion and depth without visual weight.</p></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="materials-outro">
+        <span>THE PALETTE IS NEVER THE POINT.</span>
+        <p>How materials meet, age and respond to light is what gives a room its character.</p>
+      </div>
+    </section>
+
+    <section class="process-explorer" id="process" aria-labelledby="process-heading">
+      <div class="process-intro">
+        <div class="process-intro__meta">
+          <span>04 / OUR APPROACH</span>
+          <span>FROM FIRST THOUGHT TO FINISHED SPACE</span>
+        </div>
+        <h2 id="process-heading">A room takes shape
+          <em>one decision at a time.</em>
+        </h2>
+        <p>Scroll through the same space as it moves from an untouched shell to a fully realised interior.</p>
+      </div>
+
+      <div class="process-scroll">
+        <div class="process-sticky">
+          <div class="process-images" aria-hidden="true">
+            <img class="process-image is-active" data-process-image="discover" src="assets/process/discover.jpg" alt="" />
+            <img class="process-image" data-process-image="define" src="assets/process/define.jpg" alt="" loading="lazy" />
+            <img class="process-image" data-process-image="design" src="assets/process/design.jpg" alt="" loading="lazy" />
+            <img class="process-image" data-process-image="refine" src="assets/process/refine.jpg" alt="" loading="lazy" />
+            <img class="process-image" data-process-image="realise" src="assets/process/realise.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="process-shade" aria-hidden="true"></div>
+
+          <div class="process-topline">
+            <span class="process-counter"><b>01</b> / 05</span>
+            <span class="process-stage-label">DISCOVER</span>
+          </div>
+
+          <div class="process-progress" aria-hidden="true">
+            <span class="process-progress__line"><i></i></span>
+            <span class="process-progress__text">01 — 05</span>
+          </div>
+
+          <div class="process-caption">
+            <span class="process-caption__number">01</span>
+            <div>
+              <h3 class="process-caption__title">Discover</h3>
+              <p class="process-caption__text">We begin with the space itself — its light, proportions, circulation and potential.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-steps">
+          <article class="process-step is-active" id="process-discover" data-process="discover" data-number="01" data-title="Discover" data-caption="We begin with the space itself — its light, proportions, circulation and potential.">
+            <div class="process-step__copy"><span>01</span><h3>Discover</h3><p>Observe first. Understand the architecture before adding anything to it.</p></div>
+          </article>
+          <article class="process-step" id="process-define" data-process="define" data-number="02" data-title="Define" data-caption="Layouts, references and material studies turn ambition into a clear design direction.">
+            <div class="process-step__copy"><span>02</span><h3>Define</h3><p>Plans, samples and proportions give the project its framework.</p></div>
+          </article>
+          <article class="process-step" id="process-design" data-process="design" data-number="03" data-title="Design" data-caption="Furniture, lighting and material choices begin to give the room rhythm, warmth and purpose.">
+            <div class="process-step__copy"><span>03</span><h3>Design</h3><p>The concept becomes tangible as the room starts to take shape.</p></div>
+          </article>
+          <article class="process-step" id="process-refine" data-process="refine" data-number="04" data-title="Refine" data-caption="The broad decisions are resolved; texture, styling and small adjustments bring everything into balance.">
+            <div class="process-step__copy"><span>04</span><h3>Refine</h3><p>We remove noise, sharpen detail and make every element feel intentional.</p></div>
+          </article>
+          <article class="process-step" id="process-realise" data-process="realise" data-number="05" data-title="Realise" data-caption="The finished room is calm, complete and ready to be lived in — not merely looked at.">
+            <div class="process-step__copy"><span>05</span><h3>Realise</h3><p>A finished interior where architecture, material and daily life finally meet.</p></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="process-outro">
+        <span>DESIGN IS A SEQUENCE, NOT A SINGLE MOMENT.</span>
+        <p>Each stage should make the next one feel inevitable.</p>
+      </div>
+    </section>
+
+    <section class="vale-studio" id="studio" aria-labelledby="studio-heading">
+      <div class="vale-meta"><span>05 / THE STUDIO</span><span>A CONSIDERED POINT OF VIEW</span></div>
+      <div class="vale-studio-grid">
+        <div class="vale-studio-copy">
+          <h2 id="studio-heading">Less noise.<br>More <em>meaning.</em></h2>
+          <p class="vale-lead">A beautiful space should feel like it could only belong to you.</p>
+          <p>We are drawn to the quiet things: the way light falls across a wall, the feel of a well-chosen handle, the proportions that make a room feel at ease.</p>
+          <p>Our approach brings architecture, interiors and the objects within them into one conversation. Each decision begins with how you want to live, and ends with a space that feels entirely your own.</p>
+          <a class="vale-link" href="#services">EXPLORE OUR EXPERTISE <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="vale-studio-figure"><img src="assets/materials/wood.jpg" alt="Natural timber and crafted joinery in a warm interior" loading="lazy" /><figcaption><span>THE BEAUTY IS IN THE DETAIL.</span><span>STUDIO VALE</span></figcaption></figure>
+      </div>
+      <div class="vale-principles"><p><span>01 / HUMAN</span>Life before layout.</p><p><span>02 / TACTILE</span>Materials with feeling.</p><p><span>03 / ENDURING</span>Character over trends.</p></div>
+    </section>
+
+    <section class="vale-services" id="services" aria-labelledby="services-heading">
+      <div class="vale-meta"><span>06 / OUR EXPERTISE</span><span>THE WHOLE PICTURE. EVERY DETAIL.</span></div>
+      <div class="vale-services-grid"><div><h2 id="services-heading">From the first line<br>to the <em>final layer.</em></h2><p class="vale-services-intro">A considered scope for every space. Explore the ways a project can take shape.</p><a class="vale-link" href="#enquire">TELL US WHAT YOU HAVE IN MIND <span aria-hidden="true">↗</span></a></div>
+      <div class="vale-service-list">
+        <details open><summary><span class="vale-num">01</span><h3>Interior architecture</h3><span class="vale-toggle" aria-hidden="true"></span></summary><div class="vale-service-body"><p>Reconsidering the bones of a space. We explore proportion, flow and light to create a framework that makes everyday life feel effortless.</p><ul><li>Spatial planning</li><li>Joinery concepts</li><li>Lighting direction</li><li>Material specification</li></ul></div></details>
+        <details><summary><span class="vale-num">02</span><h3>Interior design</h3><span class="vale-toggle" aria-hidden="true"></span></summary><div class="vale-service-body"><p>A complete visual language, developed around the people who use the space. Colour, texture and furniture come together with clarity and purpose.</p><ul><li>Concept development</li><li>Finishes &amp; palettes</li><li>Furniture selection</li><li>Decorative lighting</li></ul></div></details>
+        <details><summary><span class="vale-num">03</span><h3>Furniture &amp; styling</h3><span class="vale-toggle" aria-hidden="true"></span></summary><div class="vale-service-body"><p>The pieces that make an interior personal. Carefully chosen objects and tactile layers bring warmth, balance and a sense of belonging.</p><ul><li>Furniture curation</li><li>Textiles &amp; rugs</li><li>Art placement</li><li>Finishing touches</li></ul></div></details>
+      </div></div>
+    </section>
+
+    <section class="vale-enquiry" id="enquire" aria-labelledby="enquiry-heading">
+      <div class="vale-meta"><span>07 / YOUR SPACE, NEXT</span><span>EVERY PROJECT STARTS WITH A CONVERSATION</span></div>
+      <div class="vale-enquiry-grid"><div><h2 id="enquiry-heading">Something<br><em>in mind?</em></h2><p class="vale-lead">A new beginning. A different perspective.<br>A space ready for its next chapter.</p><p class="vale-demo-note">Explore the project brief below. This is a concept portfolio; enquiries are not sent or stored.</p></div>
+      <form class="vale-form">
+        <fieldset><legend>01 / WHAT ARE YOU ENVISIONING?</legend><div class="vale-choices"><label><input type="radio" name="type" value="Residential" required checked /><span>Residential</span></label><label><input type="radio" name="type" value="Commercial" /><span>Commercial</span></label><label><input type="radio" name="type" value="Hospitality" /><span>Hospitality</span></label></div></fieldset>
+        <div class="vale-fields"><label>Your name<input name="name" autocomplete="name" placeholder="Full name" required maxlength="100" /></label><label>Email address<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required maxlength="200" /></label><label>Project location<input name="location" placeholder="Town, city or region" required maxlength="150" /></label><label>Anticipated budget<select name="budget"><option value="To be discussed">To be discussed</option><option>Under £50,000</option><option>£50,000–£150,000</option><option>£150,000–£500,000</option><option>£500,000+</option></select></label></div>
+        <label class="vale-message">Tell us about your space<textarea name="brief" rows="3" placeholder="The space, your ambitions, and your ideal timing…" required maxlength="4000"></textarea></label>
+        <button class="vale-submit" type="submit">PREVIEW YOUR PROJECT BRIEF <span aria-hidden="true">↗</span></button>
+        <p class="vale-form-note">Your details stay in this page. Nothing is submitted.</p>
+        <div class="vale-brief" hidden tabindex="-1"><p class="vale-meta">YOUR PROJECT BRIEF</p><pre></pre><button type="button" class="vale-download">DOWNLOAD BRIEF ↓</button><p role="status">Your brief is ready to review. No enquiry has been sent.</p></div>
+      </form></div>
+    </section>
+    <footer class="vale-footer"><div class="vale-footer-top"><a href="#top" class="vale-wordmark">STUDIO VALE</a><a class="vale-link" href="#top">BACK TO TOP ↑</a></div><nav aria-label="Footer navigation"><a href="#projects">Selected projects</a><a href="#materials">Materials</a><a href="#process">Our approach</a><a href="#studio">The studio</a><a href="#enquire">Start a project</a></nav><div class="vale-footer-bottom"><span>© 2026 STUDIO VALE</span><span>CONCEPT PORTFOLIO · IMAGINED SPACES</span><span>THOUGHTFULLY SHAPED.</span></div></footer>
+  </main>
+
+  <dialog class="project-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close project">CLOSE ×</button>
+    <div class="dialog-grid">
+      <div class="dialog-image-wrap"><img class="dialog-image" alt="" /></div>
+      <div class="dialog-copy">
+        <p class="dialog-kicker"></p>
+        <h2 id="dialog-title"></h2>
+        <p class="dialog-body"></p>
+        <dl class="dialog-details">
+          <div><dt>TYPE</dt><dd>Residential</dd></div>
+          <div><dt>STATUS</dt><dd>Concept Project</dd></div>
+          <div><dt>YEAR</dt><dd>2026</dd></div>
+        </dl>
+        <p class="dialog-note">Full case study imagery will be added in the next build.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+  <script src="chapters.js"></script>
+</body>
+</html>
