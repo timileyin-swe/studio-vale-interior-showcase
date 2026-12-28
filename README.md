@@ -50,3 +50,7 @@ Open `index.html` in a browser, or serve the folder with any static web server.
 ## Portfolio Note
 
 The project uses illustrative concept imagery and is presented as a design/development showcase rather than a real client website.
+
+## License
+
+The code is under the [MIT license](LICENSE). Images and video are not covered by it.
